@@ -1,0 +1,19 @@
+# Ambiente virtual
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Dados locais
+data/
+
+# Variáveis de ambiente
+.env
+
+# Streamlit
+.streamlit/
+
+# SO
+.DS_Store
+Thumbs.db
